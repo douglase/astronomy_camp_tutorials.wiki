@@ -4,6 +4,7 @@ Legacy access: http://data.astronomycamp.org/
 ## Public data google cloud bucket:
 
 ### install gcsfuse 
+(https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/installing.md)
 
     export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s`
     echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee /etc/apt/sources.list.d/gcsfuse.list
